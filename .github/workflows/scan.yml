@@ -21,18 +21,9 @@ jobs:
           get https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Linux_x86_64.tar.gz 039f7d03cbb51932a7d36b9234e9f07705723a22899fc047602702921ac11757; tar xzf a
           get https://github.com/ossf/scorecard/releases/download/v5.7.0/scorecard_5.7.0_linux_amd64.tar.gz 3b08ec0a8681806c3e744ec9210742a502c7d66f06f25523b70f7128738235d3; tar xzf a
           get https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-amd64 94009f287cfcc046ff371824824c203a8a44c981ca2dac344052744897c29c3a; mv a lock; chmod +x lock
-      - name: zizmor
-        if: always()
-        run: for w in hidden moved compiled; do echo "ZZ $w"; ~/t/zizmor --persona auditor --no-exit-codes --format plain .github/workflows/trap-$w.yml; done
-      - name: poutine
-        if: always()
-        run: ~/t/poutine analyze_repo eduardafa/action-watchdog-test --token "$GH_TOKEN" --format json --quiet --disable-version-check
-      - name: scorecard
-        if: always()
-        run: GITHUB_AUTH_TOKEN=$GH_TOKEN ~/t/scorecard --repo=github.com/eduardafa/action-watchdog-test --checks=Pinned-Dependencies,Token-Permissions,Dangerous-Workflow --show-details --format json
-      - name: lock file
-        if: always()
+      - name: poutine and zizmor on a repo that only has the hidden workflow
         run: |
-          ~/t/lock --help | head -40
-          ~/t/lock .github/workflows/trap-hidden.yml .github/workflows/trap-moved.yml .github/workflows/trap-compiled.yml < /dev/null; echo "exit $?"
-          cat .github/workflows/actions.lock
+          mkdir -p /tmp/x/.github/workflows; cp .github/workflows/trap-hidden.yml /tmp/x/.github/workflows/; cd /tmp/x
+          git init -q -b main; git remote add origin https://github.com/example/example; git add -A; git -c user.name=x -c user.email=x@example.com commit -qm x
+          ~/t/poutine analyze_local . --format json --quiet --disable-version-check | head -c 1500; echo
+          ~/t/zizmor --persona auditor --no-exit-codes --format plain . | sed 's/\x1b\[[0-9;]*m//g' | grep -E '^(help|warning|error|info|[0-9]+ |No)'
