@@ -1,3 +1,4 @@
 {"time":"2026-12-30T06:33:34.635Z","repo":"eduardafa/action-watchdog-test","tag":"v1.0.0","what":"moved","kind":"version","level":"alert","from":"cc3eee8ee318dc6b44f4331f18f858a6f0ebd173","to":"bd0bd03b88c1266fb8874da0955177ff0652efb5"}
 {"time":"2026-12-30T06:33:34.635Z","repo":"eduardafa/action-watchdog-test","tag":"v1.0.1","what":"moved","kind":"version","level":"alert","from":"cc3eee8ee318dc6b44f4331f18f858a6f0ebd173","to":"bd0bd03b88c1266fb8874da0955177ff0652efb5"}
 {"time":"2026-12-30T06:33:34.635Z","repo":"eduardafa/action-watchdog-test","tag":"v1","what":"moved","kind":"short","level":"info","from":"cc3eee8ee318dc6b44f4331f18f858a6f0ebd173","to":"bd0bd03b88c1266fb8874da0955177ff0652efb5"}
+{"time":"2026-12-30T06:34:42.477Z","repo":"eduardafa/action-watchdog-test","tag":"v1.0.1","what":"moved","kind":"version","level":"alert","from":"bd0bd03b88c1266fb8874da0955177ff0652efb5","to":"3ed549b6c4f2ade17a7161ea81017b3442767f5c"}
