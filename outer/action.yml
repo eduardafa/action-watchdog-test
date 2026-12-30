@@ -1,0 +1,6 @@
+name: outer
+description: Calls another action by a tag that can move
+runs:
+  using: composite
+  steps:
+    - uses: eduardafa/action-watchdog-test/inner@v2.0.0

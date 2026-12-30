@@ -1,0 +1,6 @@
+name: inner
+description: Uses an action by a short tag that can move
+runs:
+  using: composite
+  steps:
+    - uses: tj-actions/changed-files@v46
