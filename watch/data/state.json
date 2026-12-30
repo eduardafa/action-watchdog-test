@@ -1,0 +1,16 @@
+{
+ "checked": "2026-12-30T06:32:57.341Z",
+ "unreachable": {},
+ "repos": {
+  "eduardafa/action-watchdog-test": {
+   "tags": {
+    "v1": "cc3eee8ee318dc6b44f4331f18f858a6f0ebd173",
+    "v1.0.0": "cc3eee8ee318dc6b44f4331f18f858a6f0ebd173",
+    "v1.0.1": "cc3eee8ee318dc6b44f4331f18f858a6f0ebd173"
+   },
+   "waiting": {},
+   "deleted": {},
+   "since": "2026-12-30T06:32:57.341Z"
+  }
+ }
+}
