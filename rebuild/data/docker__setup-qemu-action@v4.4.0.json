@@ -1,0 +1,21 @@
+{
+ "name": "docker/setup-qemu-action",
+ "tag": "v4.4.0",
+ "sha": "99012661954931238ded8c8b007157a8430204e1",
+ "checked": "2026-12-29T22:49:06.373Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "1bf621640c20116df7f3537fedb1f9f26dc0a216e3beefec2dc6cd065cde6be6",
+   "rebuilt": "1bf621640c20116df7f3537fedb1f9f26dc0a216e3beefec2dc6cd065cde6be6"
+  }
+ ]
+}

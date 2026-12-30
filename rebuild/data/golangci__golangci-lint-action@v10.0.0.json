@@ -1,0 +1,27 @@
+{
+ "name": "golangci/golangci-lint-action",
+ "tag": "v10.0.0",
+ "sha": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
+ "checked": "2026-12-29T22:49:08.491Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/run/index.js",
+   "kind": "exact match",
+   "released": "8a7705d9435f64677d247aada60214a08ffc833777b6da563140fe8dae628199",
+   "rebuilt": "8a7705d9435f64677d247aada60214a08ffc833777b6da563140fe8dae628199"
+  },
+  {
+   "file": "dist/post_run/index.js",
+   "kind": "exact match",
+   "released": "482df2b2cd4efebc6639074744869a032239e73eda66e233a7810f7040bd0008",
+   "rebuilt": "482df2b2cd4efebc6639074744869a032239e73eda66e233a7810f7040bd0008"
+  }
+ ]
+}

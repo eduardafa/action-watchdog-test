@@ -1,0 +1,22 @@
+{
+ "name": "ncipollo/release-action",
+ "tag": "v1.21.0",
+ "sha": "339a81892b84b4eeb0f6e744e4574d79d0d9b8dd",
+ "checked": "2026-12-29T22:49:09.549Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 1,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "b273bcdd6cd583fcc6f9eff5f84a37b7da6ca5d744b330379ee66ae1866de3f6",
+   "rebuilt": "b273bcdd6cd583fcc6f9eff5f84a37b7da6ca5d744b330379ee66ae1866de3f6"
+  }
+ ]
+}

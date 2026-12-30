@@ -1,0 +1,21 @@
+{
+ "name": "docker/build-push-action",
+ "tag": "v7.4.0",
+ "sha": "c3c9e263c25d99ce0380d002d59b67737d91b0dc",
+ "checked": "2026-12-29T22:49:05.488Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "b9ace886dec0d447decb59814fa1bad75637d99b271b8bfc8d936c2aa8351031",
+   "rebuilt": "b9ace886dec0d447decb59814fa1bad75637d99b271b8bfc8d936c2aa8351031"
+  }
+ ]
+}

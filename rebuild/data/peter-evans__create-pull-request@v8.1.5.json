@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/create-pull-request",
+ "tag": "v8.1.5",
+ "sha": "e5b5aa8e18f676760a46ca8f5678522165749f77",
+ "checked": "2026-12-29T23:27:15.976Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "ef65ee8394b063b7036f6a76a259560e9dd31255f621c44242a47a5b4c00f8c2",
+   "rebuilt": "ef65ee8394b063b7036f6a76a259560e9dd31255f621c44242a47a5b4c00f8c2"
+  }
+ ]
+}

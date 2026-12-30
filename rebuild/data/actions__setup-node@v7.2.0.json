@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-node",
+ "tag": "v7.2.0",
+ "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+ "checked": "2026-12-29T22:49:03.953Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "5fa97f2955c7383c1f32b695970a57c30d9720dd6ccbfaaa7f1944eb94356eee",
+   "rebuilt": "5fa97f2955c7383c1f32b695970a57c30d9720dd6ccbfaaa7f1944eb94356eee"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "exact match",
+   "released": "a85c1f56152fed83c2e0057202a681419cf8f4e67b5c480f0ce6ed2f10e954f0",
+   "rebuilt": "a85c1f56152fed83c2e0057202a681419cf8f4e67b5c480f0ce6ed2f10e954f0"
+  }
+ ]
+}

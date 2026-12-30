@@ -1,0 +1,27 @@
+{
+ "name": "aws-actions/amazon-ecr-login",
+ "tag": "v2.2.1",
+ "sha": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
+ "checked": "2026-12-29T22:49:09.715Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 13,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "58cb5b92c672e9cd4dbfadd7bc2aa151090560cfa144ac87bef86b2fd03ebb78",
+   "rebuilt": "58cb5b92c672e9cd4dbfadd7bc2aa151090560cfa144ac87bef86b2fd03ebb78"
+  },
+  {
+   "file": "dist/cleanup/index.js",
+   "kind": "exact match",
+   "released": "332155cd730e003dd77fde99a9da4e8da20f4e05d6861045d19e168bfad5d75c",
+   "rebuilt": "332155cd730e003dd77fde99a9da4e8da20f4e05d6861045d19e168bfad5d75c"
+  }
+ ]
+}

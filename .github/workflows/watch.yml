@@ -1,0 +1,45 @@
+name: Watch tags
+on:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: watch
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # to commit what it saw
+    outputs:
+      checked: ${{ steps.when.outputs.checked }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: node watch/watch.ts
+      - run: sh watch/save.sh
+      - id: when
+        run: echo "checked=$(node -p 'require("./watch/data/state.json").checked')" >> "$GITHUB_OUTPUT"
+
+  alert:
+    needs: watch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node alerts/send.ts
+        env:
+          CHECKED_AT: ${{ needs.watch.outputs.checked }}
+          GITHUB_TOKEN: ${{ github.token }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}

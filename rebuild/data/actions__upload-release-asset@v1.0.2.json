@@ -1,0 +1,21 @@
+{
+ "name": "actions/upload-release-asset",
+ "tag": "v1.0.2",
+ "sha": "e8f9f06c4b078e705bd2ea027f0926603fc9b4d5",
+ "checked": "2026-12-29T22:49:08.605Z",
+ "verdict": "folder path",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "folder path",
+   "released": "1b5eb332b5a6c974c32d077f27093d9132f4d67b446f897c7759f1a4f046807c",
+   "rebuilt": "af1f53456dab7fed96de432cfd45f62686a686f81314864a5301252305099c40"
+  }
+ ]
+}

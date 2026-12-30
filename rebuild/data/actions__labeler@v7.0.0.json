@@ -1,0 +1,21 @@
+{
+ "name": "actions/labeler",
+ "tag": "v7.0.0",
+ "sha": "bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13",
+ "checked": "2026-12-29T22:49:09.118Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "ef34462344343afdb419d917fb9ea2680d181d07786b983879c4ef767f2b7fd9",
+   "rebuilt": "ef34462344343afdb419d917fb9ea2680d181d07786b983879c4ef767f2b7fd9"
+  }
+ ]
+}

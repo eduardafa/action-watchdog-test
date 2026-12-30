@@ -1,0 +1,299 @@
+[
+ {
+  "repo": "tj-actions/changed-files",
+  "start": "2025-03-14T16:00Z",
+  "end": "2025-03-15T14:00Z",
+  "tags": 359,
+  "moved": 359,
+  "versionsMoved": 313,
+  "beforeFrom": "today",
+  "sources": [
+   "https://github.com/advisories/GHSA-mrrh-fwg8-r2c3",
+   "https://unit42.paloaltonetworks.com/github-actions-supply-chain-attack/"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 313,
+   "reviews": 0,
+   "normal": 46
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 313,
+   "reviews": 0,
+   "normal": 46
+  },
+  "caught": "alert",
+  "page": "313 versions moved",
+  "examples": [
+   {
+    "tag": "v9.1",
+    "from": "2c0d12b627191145ce31c2a098d8d37e93b35861",
+    "to": "0e58ed8671d6b60d0890c21b07f8835ace038e67"
+   },
+   {
+    "tag": "v9.2",
+    "from": "75933dc40b241db3752ed4c9e2f24cb7cfff51f9",
+    "to": "0e58ed8671d6b60d0890c21b07f8835ace038e67"
+   },
+   {
+    "tag": "v9.3",
+    "from": "2a771ad30d623c27165b3677688ebe3f17c49f65",
+    "to": "0e58ed8671d6b60d0890c21b07f8835ace038e67"
+   }
+  ]
+ },
+ {
+  "repo": "aquasecurity/trivy-action",
+  "start": "2026-03-19T17:43Z",
+  "end": "2026-03-20T05:40Z",
+  "tags": 74,
+  "moved": 73,
+  "versionsMoved": 73,
+  "beforeFrom": "archive",
+  "archived": "2026-02-17",
+  "snapshot": "91268b7aa7bf02cd8505a069a39accb82f247971",
+  "sources": [
+   "https://github.com/advisories/GHSA-69fq-xp46-6x23",
+   "https://www.stepsecurity.io/blog/trivy-compromised-a-second-time---malicious-v0-69-4-release"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 73,
+   "reviews": 0,
+   "normal": 0
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 73,
+   "reviews": 0,
+   "normal": 0
+  },
+  "caught": "alert",
+  "page": "73 versions moved",
+  "examples": [
+   {
+    "tag": "0.9.0",
+    "from": "cff3e9a7f62c41dd51975266d0ae235709e39c41",
+    "to": "b745a35bad072d93a9b83080e9920ec52c6b5a27"
+   },
+   {
+    "tag": "0.9.1",
+    "from": "8bd2f9fbda2109502356ff8a6a89da55b1ead252",
+    "to": "da73ae0790e458e878b300b57ceb5f81ac573b46"
+   },
+   {
+    "tag": "0.9.2",
+    "from": "1f0aa582c8c8f5f7639610d6d38baddfea4fdcee",
+    "to": "7550f14b64c1c724035a075b36e71423719a1f30"
+   }
+  ]
+ },
+ {
+  "repo": "aquasecurity/setup-trivy",
+  "start": "2026-03-19T17:43Z",
+  "end": "2026-03-19T21:44Z",
+  "tags": 7,
+  "moved": 7,
+  "versionsMoved": 7,
+  "beforeFrom": "archive",
+  "archived": "2026-01-23",
+  "snapshot": "4277ec6f1ea8040cf86d2746af9463d505498afc",
+  "sources": [
+   "https://github.com/advisories/GHSA-69fq-xp46-6x23",
+   "https://www.stepsecurity.io/blog/trivy-compromised-a-second-time---malicious-v0-69-4-release"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 7,
+   "reviews": 0,
+   "normal": 0
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 7,
+   "reviews": 0,
+   "normal": 0
+  },
+  "caught": "alert",
+  "page": "7 versions moved",
+  "examples": [
+   {
+    "tag": "v0.2.3",
+    "from": "9ea583eb67910444b1f64abf338bd2e105a0a93d",
+    "to": "6d8d730153d6151e03549f276faca0275ed9c7b2"
+   },
+   {
+    "tag": "v0.2.4",
+    "from": "e6c2c5e321ed9123bda567646e2f96565e34abe1",
+    "to": "99b93c070aac11b52dfc3e41a55cbb24a331ae75"
+   },
+   {
+    "tag": "v0.2.5",
+    "from": "3fb12ec12f41e471780db15c232d5dd185dcb514",
+    "to": "f4436225d8a5fd1715d3c2290d8a50643e726031"
+   }
+  ]
+ },
+ {
+  "repo": "Checkmarx/kics-github-action",
+  "start": "2026-03-23T12:58Z",
+  "end": "2026-03-23T16:50Z",
+  "tags": 8,
+  "moved": 8,
+  "versionsMoved": 7,
+  "beforeFrom": "today",
+  "sources": [
+   "https://www.wiz.io/blog/teampcp-attack-kics-github-action"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 7,
+   "reviews": 0,
+   "normal": 1
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 1,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 7,
+   "reviews": 0,
+   "normal": 1
+  },
+  "caught": "alert",
+  "page": "7 versions moved",
+  "examples": [
+   {
+    "tag": "v2.1.18",
+    "from": "9972ef1336d0246f5d3f75d2d2a4218852c955cc",
+    "to": "3fdeadb81fbeddc1453163cc87bc173911fd47e2"
+   },
+   {
+    "tag": "v2.1.19",
+    "from": "b8d1f987a0b9fc39faffda7d6b95276e4f2a5bdf",
+    "to": "310734c0ffd29438f6195a24e2cbbacfdc33c9ab"
+   },
+   {
+    "tag": "v2.1.20",
+    "from": "05aa5eb70eede1355220f4ca5238d96b397e30a6",
+    "to": "b974e53df1e3a2cd22ea90f0ec01882394feede4"
+   }
+  ]
+ },
+ {
+  "repo": "reviewdog/action-setup",
+  "start": "2025-03-11T18:42Z",
+  "end": "2025-03-11T20:31Z",
+  "tags": 16,
+  "moved": 1,
+  "versionsMoved": 0,
+  "beforeFrom": "archive",
+  "archived": "2024-12-12",
+  "snapshot": "cefa28a48290668f4ed82941ebda414dfe39214c",
+  "sources": [
+   "https://github.com/advisories/GHSA-qmg3-hpqr-gqvc",
+   "https://www.wiz.io/blog/new-github-action-supply-chain-attack-reviewdog-action-setup"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 1
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 1,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 1
+  },
+  "caught": "review",
+  "page": "Short tag to review",
+  "examples": [
+   {
+    "tag": "v1",
+    "from": "3f401fe1d58fe77e10d665ab713057375e39b887",
+    "to": "f0d342d24037bb11d26b9bd8496e0808ba32e9ec"
+   }
+  ]
+ },
+ {
+  "repo": "xygeni/xygeni-action",
+  "start": "2026-03-03T10:49Z",
+  "end": "2026-03-10T10:20Z",
+  "tags": 9,
+  "moved": 1,
+  "versionsMoved": 0,
+  "beforeFrom": "today",
+  "sources": [
+   "https://github.com/advisories/GHSA-f8q5-h5qh-33mh",
+   "https://www.stepsecurity.io/blog/xygeni-action-compromised-c2-reverse-shell-backdoor-injected-via-tag-poisoning"
+  ],
+  "quiet": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 0
+  },
+  "first": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 1
+  },
+  "second": {
+   "alerts": 0,
+   "reviews": 1,
+   "normal": 0
+  },
+  "restored": {
+   "alerts": 0,
+   "reviews": 0,
+   "normal": 1
+  },
+  "caught": "review",
+  "page": "Short tag to review",
+  "examples": [
+   {
+    "tag": "v5",
+    "from": "ea66a5ad3128270e853f46013be382e761d930b9",
+    "to": "4bf1d4e19ad81a3e8d4063755ae0f482dd3baf12"
+   }
+  ]
+ }
+]

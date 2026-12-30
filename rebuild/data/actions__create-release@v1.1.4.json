@@ -1,0 +1,21 @@
+{
+ "name": "actions/create-release",
+ "tag": "v1.1.4",
+ "sha": "0cb9c9b65d5d1901c1f53e5e66eaf4afd303e70e",
+ "checked": "2026-12-29T22:49:08.438Z",
+ "verdict": "folder path",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "folder path",
+   "released": "d3f43ecc8fdad54834cadc46b2467a49cf9b30ebeb7b6e737007d44032f93036",
+   "rebuilt": "2dc7a3021933aa9523eab7502f9c349985fb08967a778c6a5556d794d79b36d3"
+  }
+ ]
+}

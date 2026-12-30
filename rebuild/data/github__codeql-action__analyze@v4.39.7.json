@@ -1,0 +1,27 @@
+{
+ "name": "github/codeql-action/analyze",
+ "tag": "v4.39.7",
+ "sha": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+ "checked": "2026-12-29T23:27:16.336Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/analyze-entry.js",
+   "kind": "exact match",
+   "released": "25cd00e7856ad446c5fb6400f5b50cd98963e732efbb6b9ec350707a97ad6a80",
+   "rebuilt": "25cd00e7856ad446c5fb6400f5b50cd98963e732efbb6b9ec350707a97ad6a80"
+  },
+  {
+   "file": "lib/analyze-post-entry.js",
+   "kind": "exact match",
+   "released": "5ddb3cd47ace0f5c59e971bf41aaa400d567f1e874cc3f87897017ae3d24046a",
+   "rebuilt": "5ddb3cd47ace0f5c59e971bf41aaa400d567f1e874cc3f87897017ae3d24046a"
+  }
+ ]
+}

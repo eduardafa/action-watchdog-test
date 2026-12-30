@@ -1,0 +1,27 @@
+{
+ "name": "gradle/actions/setup-gradle",
+ "tag": "v6.5.0",
+ "sha": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+ "checked": "2026-12-29T22:49:09.228Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup-gradle/main/index.js",
+   "kind": "exact match",
+   "released": "7ceb9bb6e40f18768845f3fba8a64aa6e6388dd4263f3e42803c5613a6267b4a",
+   "rebuilt": "7ceb9bb6e40f18768845f3fba8a64aa6e6388dd4263f3e42803c5613a6267b4a"
+  },
+  {
+   "file": "dist/setup-gradle/post/index.js",
+   "kind": "exact match",
+   "released": "53c626df329f2acd60e18cb7c576443a01045906f289f63d64b571eeb5199754",
+   "rebuilt": "53c626df329f2acd60e18cb7c576443a01045906f289f63d64b571eeb5199754"
+  }
+ ]
+}

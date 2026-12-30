@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-go",
+ "tag": "v7.1.0",
+ "sha": "d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+ "checked": "2026-12-29T22:49:05.153Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "cf7efad9eca7e6167ffd7d25559105c36df6c70dfcac6f39d329aa9f5afd4fdc",
+   "rebuilt": "cf7efad9eca7e6167ffd7d25559105c36df6c70dfcac6f39d329aa9f5afd4fdc"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "exact match",
+   "released": "31f48b1fa3bcf0f38f6effd8c3a1a7c8fe344a1db3297a76f680aaba79847da7",
+   "rebuilt": "31f48b1fa3bcf0f38f6effd8c3a1a7c8fe344a1db3297a76f680aaba79847da7"
+  }
+ ]
+}

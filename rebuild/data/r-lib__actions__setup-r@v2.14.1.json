@@ -1,0 +1,21 @@
+{
+ "name": "r-lib/actions/setup-r",
+ "tag": "v2.14.1",
+ "sha": "1e03434f9fdf4224c0fdecbfa86c12cc9505979a",
+ "checked": "2026-12-29T23:27:16.299Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "setup-r/dist/index.js",
+   "kind": "exact match",
+   "released": "0222085a7148fcd647a742628f8401018f1fcd7718bd10cbf3ca97c46e7d6725",
+   "rebuilt": "0222085a7148fcd647a742628f8401018f1fcd7718bd10cbf3ca97c46e7d6725"
+  }
+ ]
+}

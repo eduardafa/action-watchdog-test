@@ -1,0 +1,21 @@
+{
+ "name": "docker/metadata-action",
+ "tag": "v6.2.0",
+ "sha": "dc802804100637a589fabce1cb79ff13a1411302",
+ "checked": "2026-12-29T22:49:06.279Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "91b260f14a7be217e6b9145845f957ba35278448b8333bb6c82348dfe0e35694",
+   "rebuilt": "91b260f14a7be217e6b9145845f957ba35278448b8333bb6c82348dfe0e35694"
+  }
+ ]
+}

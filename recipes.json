@@ -1,0 +1,90 @@
+{
+  "_": "Build commands taken from each project's own scripts or docs. Anything not listed uses `run build`.",
+  "actions/upload-artifact": {
+    "build": [
+      "release"
+    ]
+  },
+  "actions/download-artifact": {
+    "build": [
+      "release"
+    ]
+  },
+  "actions/deploy-pages": {
+    "build": [
+      "prepare"
+    ]
+  },
+  "actions/configure-pages": {
+    "build": [
+      "prepare"
+    ]
+  },
+  "ruby/setup-ruby": {
+    "build": [
+      "package"
+    ]
+  },
+  "aws-actions/configure-aws-credentials": {
+    "build": [
+      "build",
+      "package"
+    ]
+  },
+  "aws-actions/amazon-ecr-login": {
+    "build": [
+      "package"
+    ]
+  },
+  "gradle/actions/setup-gradle": {
+    "root": "sources",
+    "lock": "package-lock.json",
+    "build": [
+      "build"
+    ],
+    "after": "cp -r dist .."
+  },
+  "astral-sh/setup-uv": {
+    "build": [
+      "build",
+      "package"
+    ]
+  },
+  "Swatinem/rust-cache": {
+    "build": [
+      "prepare"
+    ]
+  },
+  "azure/webapps-deploy": {
+    "build": [
+      "package"
+    ]
+  },
+  "shivammathur/setup-php": {
+    "build": [
+      "build",
+      "release"
+    ],
+    "node": 24,
+    "why": "Fixed after the first try: .node-version says 20, but its npm rejects the lock file. The project's CI uses 24."
+  },
+  "skills/action-text-variables": {
+    "build": [
+      "package"
+    ]
+  },
+  "skills/action-keyphrase-checker": {
+    "build": [
+      "package"
+    ]
+  },
+  "ncipollo/release-action": {
+    "build": [
+      "build",
+      "package"
+    ]
+  },
+  "actions-rs/toolchain": {
+    "why": "Can't be rebuilt: @actions-rs/core is only on GitHub Packages, which needs a login. Untrusted code never gets one."
+  }
+}

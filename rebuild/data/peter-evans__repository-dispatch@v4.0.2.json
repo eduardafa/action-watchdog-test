@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/repository-dispatch",
+ "tag": "v4.0.2",
+ "sha": "3f40440ec41d4ddbb8d5547227de8c83cd0ca85d",
+ "checked": "2026-12-29T23:27:16.428Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "1dcd14295d89108204ac1f803b185570b0a27ef37899e4a6f02fb09d60bbcee3",
+   "rebuilt": "1dcd14295d89108204ac1f803b185570b0a27ef37899e4a6f02fb09d60bbcee3"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "JamesIves/github-pages-deploy-action",
+ "tag": "v4.9.0",
+ "sha": "fa24774553152dd7873cd16ebd8d959b010c5445",
+ "checked": "2026-12-29T22:49:07.295Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/main.js",
+   "kind": "exact match",
+   "released": "b0cdb31bea73a0db30f34a5877475660d94888c0ebd1ce2c7a579bc54586db8d",
+   "rebuilt": "b0cdb31bea73a0db30f34a5877475660d94888c0ebd1ce2c7a579bc54586db8d"
+  }
+ ]
+}

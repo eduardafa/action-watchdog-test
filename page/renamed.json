@@ -1,0 +1,17 @@
+{
+ "education/autograding": "github-education-resources/autograding",
+ "jlumbroso/free-disk-space": "lumbroso-commons/free-disk-space",
+ "usthe/issues-translate-action": "dromara/issues-translate-action",
+ "wowchemy/gh-action-updater": "HugoBlox/gh-action-updater",
+ "mymindstorm/setup-emsdk": "emscripten-core/setup-emsdk",
+ "vedantmgoyal2009/winget-releaser": "vedantmgoyal9/winget-releaser",
+ "errata-ai/vale-action": "vale-cli/vale-action",
+ "larsoner/circleci-artifacts-redirector-action": "scientific-python/circleci-artifacts-redirector-action",
+ "Kir-Antipov/mc-publish": "Kira-NT/mc-publish",
+ "OSDKDev/lock-issues": "thisisnacho/lock-issues",
+ "yogstation13/DreamAnnotate": "alexkar598/DreamAnnotate",
+ "frenck/action-addon-linter": "frenck/action-app-linter",
+ "heinrichreimer/github-changelog-generator-action": "janheinrichmerker/action-github-changelog-generator",
+ "isbang/compose-action": "hoverkraft-tech/compose-action",
+ "OSDKDev/unlock-issues": "thisisnacho/unlock-issues"
+}

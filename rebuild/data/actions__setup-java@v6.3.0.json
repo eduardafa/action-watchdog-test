@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-java",
+ "tag": "v6.3.0",
+ "sha": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+ "checked": "2026-12-29T22:49:04.731Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 8,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "83cc7f31a2d5ebdb3256c61eb551080320c8c13573c99406dea04ef26fe3321e",
+   "rebuilt": "83cc7f31a2d5ebdb3256c61eb551080320c8c13573c99406dea04ef26fe3321e"
+  },
+  {
+   "file": "dist/cleanup/index.js",
+   "kind": "exact match",
+   "released": "b4f56227c71eaa07445f1c70e39090d71d51fd95d8f2e212235515d44098aaa8",
+   "rebuilt": "b4f56227c71eaa07445f1c70e39090d71d51fd95d8f2e212235515d44098aaa8"
+  }
+ ]
+}

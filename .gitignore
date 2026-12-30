@@ -1,0 +1,8 @@
+# Raw output from building other people's projects: large, unreviewed, and contains local paths.
+data/history/
+data/results/*.log
+data/results/*.diff
+.dev.vars*
+.wrangler/
+node_modules/
+site/

@@ -1,0 +1,21 @@
+{
+ "name": "android-actions/setup-android",
+ "tag": "v4.0.4",
+ "sha": "be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd",
+ "checked": "2026-12-29T22:49:09.612Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "055d9e00e85fcce754564698758c9c18f9d292457448e139743729c4330b6541",
+   "rebuilt": "055d9e00e85fcce754564698758c9c18f9d292457448e139743729c4330b6541"
+  }
+ ]
+}

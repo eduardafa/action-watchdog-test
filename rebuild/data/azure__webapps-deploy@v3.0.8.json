@@ -1,0 +1,21 @@
+{
+ "name": "azure/webapps-deploy",
+ "tag": "v3.0.8",
+ "sha": "02a81bead70021f5284939794bcec79c271ab383",
+ "checked": "2026-12-29T22:49:08.135Z",
+ "verdict": "order only",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "order only",
+   "released": "f84110b630fc47fa20dd8acbe39996ef0fe78057dfe823e27c0cad8bfcc46a64",
+   "rebuilt": "3d9679b6c1c89f0ed2e0016152ce20a17d0d4e82bb158c9058f715ef686d25ec"
+  }
+ ]
+}

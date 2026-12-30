@@ -1,0 +1,21 @@
+{
+ "name": "skills/action-text-variables",
+ "tag": "v4.0.1",
+ "sha": "d277ce34621ab00a53db0517d18304a7032453c5",
+ "checked": "2026-12-29T22:49:08.792Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "8b05949db2a5f4038e9afe4b8556f37ea7588febd2a6057ee40475dbdf84815e",
+   "rebuilt": "8b05949db2a5f4038e9afe4b8556f37ea7588febd2a6057ee40475dbdf84815e"
+  }
+ ]
+}

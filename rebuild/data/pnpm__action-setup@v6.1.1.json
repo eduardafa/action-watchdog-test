@@ -1,0 +1,21 @@
+{
+ "name": "pnpm/action-setup",
+ "tag": "v6.1.1",
+ "sha": "73e46992e05b19abd31f2f3c20e0e7370d762115",
+ "checked": "2026-12-29T22:49:06.184Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "25e73ed48df2818a582501991b710d2a08c4eebfcdf2cf3387a7a5c9cae623f9",
+   "rebuilt": "25e73ed48df2818a582501991b710d2a08c4eebfcdf2cf3387a7a5c9cae623f9"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "actions/deploy-pages",
+ "tag": "v5.0.1",
+ "sha": "368f82528645a54fb793d4d04e342629a3f51346",
+ "checked": "2026-12-29T22:49:05.255Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "63fd34d89cd23d8848618a019f978f2225880a38afe2328e6e7d72f20fc44e89",
+   "rebuilt": "63fd34d89cd23d8848618a019f978f2225880a38afe2328e6e7d72f20fc44e89"
+  }
+ ]
+}

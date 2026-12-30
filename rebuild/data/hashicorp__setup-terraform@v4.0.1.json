@@ -1,0 +1,21 @@
+{
+ "name": "hashicorp/setup-terraform",
+ "tag": "v4.0.1",
+ "sha": "dfe3c3f87815947d99a8997f908cb6525fc44e9e",
+ "checked": "2026-12-29T22:49:09.297Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "52c9c8e12291795eebab7b0b59976eb5bce06adffe7bcd9d6177d06b6480be00",
+   "rebuilt": "52c9c8e12291795eebab7b0b59976eb5bce06adffe7bcd9d6177d06b6480be00"
+  }
+ ]
+}

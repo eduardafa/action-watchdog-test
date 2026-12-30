@@ -1,0 +1,21 @@
+{
+ "name": "softprops/action-gh-release",
+ "tag": "v3.1.1",
+ "sha": "4b16ca36ffa01f3b44351ceb81325d21f48602d5",
+ "checked": "2026-12-29T22:49:05.192Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "2e3cc39bec85a3225c3e8aa0f689b01a2b50fe578c555ba76de99527308fe3cd",
+   "rebuilt": "2e3cc39bec85a3225c3e8aa0f689b01a2b50fe578c555ba76de99527308fe3cd"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-dotnet",
+ "tag": "v6.1.0",
+ "sha": "0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+ "checked": "2026-12-29T22:49:06.860Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "2a0f0ef9ee6b14d9244cde67468e7a00dc85f108398266c7afdcbe43e9ab0e07",
+   "rebuilt": "2a0f0ef9ee6b14d9244cde67468e7a00dc85f108398266c7afdcbe43e9ab0e07"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "exact match",
+   "released": "8dd4d116044afccdfcc839563522877bbef0326b5d671ab460be31fa2c10958f",
+   "rebuilt": "8dd4d116044afccdfcc839563522877bbef0326b5d671ab460be31fa2c10958f"
+  }
+ ]
+}

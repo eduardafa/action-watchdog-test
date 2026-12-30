@@ -1,0 +1,21 @@
+{
+ "name": "peaceiris/actions-gh-pages",
+ "tag": "v4.1.0",
+ "sha": "84c30a85c19949d7eee79c4ff27748b70285e453",
+ "checked": "2026-12-29T22:49:06.400Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/index.js",
+   "kind": "exact match",
+   "released": "3ac06cc8f41f3bf998afbc27ecf5e073219324bb24b0a46c1fff740a89cd9eac",
+   "rebuilt": "3ac06cc8f41f3bf998afbc27ecf5e073219324bb24b0a46c1fff740a89cd9eac"
+  }
+ ]
+}

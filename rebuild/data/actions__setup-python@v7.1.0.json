@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-python",
+ "tag": "v7.1.0",
+ "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+ "checked": "2026-12-29T22:49:03.899Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "e6cb9c9f1b2f6c9c982c4939eb77dabefd5ef3730d79ff5cde6f63ae8b0184c8",
+   "rebuilt": "e6cb9c9f1b2f6c9c982c4939eb77dabefd5ef3730d79ff5cde6f63ae8b0184c8"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "exact match",
+   "released": "48e61419c67354e2a1d396bbfbd243e39199fc10e6a19db9e51801c5014df65e",
+   "rebuilt": "48e61419c67354e2a1d396bbfbd243e39199fc10e6a19db9e51801c5014df65e"
+  }
+ ]
+}

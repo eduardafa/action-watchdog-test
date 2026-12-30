@@ -1,0 +1,21 @@
+{
+ "name": "goreleaser/goreleaser-action",
+ "tag": "v7.3.0",
+ "sha": "a4f02ab5355a589de60d917a659ce617ed19b3de",
+ "checked": "2026-12-29T22:49:09.104Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "2bdbe3eb6fad05421770b125639a02ed707ebcbe7ecc2db25b43d547904a2b3b",
+   "rebuilt": "2bdbe3eb6fad05421770b125639a02ed707ebcbe7ecc2db25b43d547904a2b3b"
+  }
+ ]
+}

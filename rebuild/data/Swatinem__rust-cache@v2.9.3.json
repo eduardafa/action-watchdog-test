@@ -1,0 +1,27 @@
+{
+ "name": "Swatinem/rust-cache",
+ "tag": "v2.9.3",
+ "sha": "d1527c8f67ef9af357290475d4af4b0fab8f12e0",
+ "checked": "2026-12-29T22:49:07.749Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/restore.js",
+   "kind": "exact match",
+   "released": "fe663d7d2fa188abdba01be739acffc3fde7f66dfd579f9917a9e3e78c1e4e81",
+   "rebuilt": "fe663d7d2fa188abdba01be739acffc3fde7f66dfd579f9917a9e3e78c1e4e81"
+  },
+  {
+   "file": "dist/save.js",
+   "kind": "exact match",
+   "released": "7a067804c0f1f976cbb84d32cee9ceb5fffa6c5d4400c54ef378679f6fccff17",
+   "rebuilt": "7a067804c0f1f976cbb84d32cee9ceb5fffa6c5d4400c54ef378679f6fccff17"
+  }
+ ]
+}

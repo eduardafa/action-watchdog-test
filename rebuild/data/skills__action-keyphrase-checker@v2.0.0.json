@@ -1,0 +1,21 @@
+{
+ "name": "skills/action-keyphrase-checker",
+ "tag": "v2.0.0",
+ "sha": "4771c016e1a66082db6bff148136b82689f7bd84",
+ "checked": "2026-12-29T22:49:09.820Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "11f29a1a8ba54ac5350104693660f4570939c0658a7413ae15c458b10b31a040",
+   "rebuilt": "11f29a1a8ba54ac5350104693660f4570939c0658a7413ae15c458b10b31a040"
+  }
+ ]
+}

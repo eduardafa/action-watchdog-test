@@ -1,0 +1,21 @@
+{
+ "name": "actions/configure-pages",
+ "tag": "v6.0.0",
+ "sha": "45bfe0192ca1faeb007ade9deae92b16b8254a0d",
+ "checked": "2026-12-29T22:49:03.804Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "b352cfb063ad37a25d3dfb882ca65bb00b654ca011d25b5a84ddd5b59561f5c5",
+   "rebuilt": "b352cfb063ad37a25d3dfb882ca65bb00b654ca011d25b5a84ddd5b59561f5c5"
+  }
+ ]
+}

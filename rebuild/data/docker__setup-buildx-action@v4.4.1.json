@@ -1,0 +1,21 @@
+{
+ "name": "docker/setup-buildx-action",
+ "tag": "v4.4.1",
+ "sha": "f87e5991a6d7451dcb8d9637bfbc97413f497069",
+ "checked": "2026-12-29T22:49:05.275Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "3b20231fa7e39b3e7652d9c8321be9f9a47565d72732940891c58b6356483d55",
+   "rebuilt": "3b20231fa7e39b3e7652d9c8321be9f9a47565d72732940891c58b6356483d55"
+  }
+ ]
+}

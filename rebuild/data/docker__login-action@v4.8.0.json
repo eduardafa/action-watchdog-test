@@ -1,0 +1,21 @@
+{
+ "name": "docker/login-action",
+ "tag": "v4.8.0",
+ "sha": "8aa5831fb8d48d8f76594c7ddde61ae58019f550",
+ "checked": "2026-12-29T22:49:05.705Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "9ad06d1a1c747921cad9e33c03b625da8694b08682a007d7f5b88be50e19ee82",
+   "rebuilt": "9ad06d1a1c747921cad9e33c03b625da8694b08682a007d7f5b88be50e19ee82"
+  }
+ ]
+}

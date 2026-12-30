@@ -1,0 +1,21 @@
+{
+ "name": "actions/github-script",
+ "tag": "v9.0.0",
+ "sha": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+ "checked": "2026-12-29T22:49:05.685Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "a19dfa306ede723fc0f980dca2c5a81058a7acdf9dca945a1ca7acbd37376c5e",
+   "rebuilt": "a19dfa306ede723fc0f980dca2c5a81058a7acdf9dca945a1ca7acbd37376c5e"
+  }
+ ]
+}

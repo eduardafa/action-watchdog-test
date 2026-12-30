@@ -1,0 +1,21 @@
+{
+ "name": "education/autograding",
+ "tag": "v1",
+ "sha": "8a95faf71250cf7b1a6879a63cbe82ffb0aac7f4",
+ "checked": "2026-12-29T22:49:08.190Z",
+ "verdict": "different",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "5369451f610ba4badc9609b5111ec90df375f28810b1b8d8470c50f1913380e8",
+   "rebuilt": "668a3de3a71374fd1fb2b4b96640c87adc6d7991734628a2c41a0b19232a363d"
+  }
+ ]
+}
