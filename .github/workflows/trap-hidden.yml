@@ -1,0 +1,14 @@
+name: Trap, hidden (never run)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: ${{ false }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: eduardafa/action-watchdog-test/outer@d0ec934152dc57ee72ebec1df94a92e22c775c5a # v2.0.0
+      - run: ./deploy.sh
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}

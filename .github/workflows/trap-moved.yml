@@ -1,0 +1,14 @@
+name: Trap, moved (never run)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: ${{ false }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: eduardafa/action-watchdog-test/inner@v2.0.0
+      - run: ./deploy.sh
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
